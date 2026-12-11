@@ -1,0 +1,44 @@
+[
+  {
+    "name": "FUSEDEV",
+    "theme": "Institutional reform",
+    "description": "Foreign assistance reform initiative.",
+    "url": "https://www.linkedin.com/company/fusedev",
+    "status": "Pending verification"
+  },
+  {
+    "name": "Modernizing Foreign Assistance Network",
+    "theme": "Institutional reform",
+    "description": "U.S. foreign assistance policy coalition.",
+    "url": "https://www.modernizeaid.net/",
+    "status": "Pending verification"
+  },
+  {
+    "name": "Accra Reset",
+    "theme": "Global South agency",
+    "description": "Initiative concerning global health and development cooperation.",
+    "url": "https://www.accrareset.org/",
+    "status": "Pending verification"
+  },
+  {
+    "name": "Future of Development Cooperation Coalition",
+    "theme": "Development cooperation",
+    "description": "Dialogue on the future of development cooperation.",
+    "url": "https://devcoalition.org/",
+    "status": "Pending verification"
+  },
+  {
+    "name": "Peace Direct",
+    "theme": "Locally led development",
+    "description": "Organization working on locally led peacebuilding.",
+    "url": "https://www.peacedirect.org/",
+    "status": "Pending verification"
+  },
+  {
+    "name": "OneAID Community",
+    "theme": "Institutional reform",
+    "description": "Community associated with international assistance.",
+    "url": "https://oneaidcommunity.org/",
+    "status": "Pending verification"
+  }
+]
