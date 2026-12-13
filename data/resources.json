@@ -12,5 +12,12 @@
     "description": "Candidate collection of initiative documents.",
     "url": "https://www.accrareset.org/documents",
     "status": "Pending verification"
+  },
+  {
+    "name": "Fuse: By Design: A Durable U.S. International Development Strategy",
+    "theme": "Institutional reform",
+    "description": "Published in December 2026, this report presents a bipartisan framework for U.S. international development cooperation, covering humanitarian assistance, global health, economic resilience and evidence-based decision-making.",
+    "url": "https://www.fusedev.org/publications/",
+    "status": "Verified publication"
   }
 ]
