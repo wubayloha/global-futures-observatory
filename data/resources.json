@@ -1,23 +1,24 @@
+
 [
   {
-    "name": "Modernizing Foreign Assistance Network: blueprint",
+    "name": "MFAN: Consensus Principles & Recommendations for the Future of U.S. International Assistance",
     "theme": "Institutional reform",
-    "description": "Candidate policy resource.",
+    "description": "Published July 15, 2025. Bipartisan recommendations on the strategic direction, institutional structure, financing and effectiveness of U.S. international assistance.",
     "url": "https://www.modernizeaid.net/press-room/mfan-bipartisan-leaders-unveil-comprehensive-blueprint-to-guide-the-future-of-u-s-foreign-assistance",
-    "status": "Pending verification"
+    "status": "Verified"
   },
   {
-    "name": "Accra Reset documents",
+    "name": "Accra Reset: Official Documents",
     "theme": "Global South agency",
-    "description": "Candidate collection of initiative documents.",
+    "description": "An official collection of reports, speeches and policy documents addressing development sovereignty, global health architecture, institutional reform and international cooperation.",
     "url": "https://www.accrareset.org/documents",
-    "status": "Pending verification"
+    "status": "Verified"
   },
   {
     "name": "Fuse: By Design: A Durable U.S. International Development Strategy",
     "theme": "Institutional reform",
-    "description": "Published in December 2026, this report presents a bipartisan framework for U.S. international development cooperation, covering humanitarian assistance, global health, economic resilience and evidence-based decision-making.",
+    "description": "Published December 2026. A strategic framework for U.S. international development cooperation, addressing humanitarian assistance, global health, economic resilience and evidence-based decision-making.",
     "url": "https://www.fusedev.org/publications/",
-    "status": "Verified publication"
+    "status": "Verified"
   }
 ]
